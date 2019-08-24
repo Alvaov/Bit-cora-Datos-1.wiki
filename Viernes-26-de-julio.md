@@ -92,15 +92,17 @@ Ejemplos:
 ### Paradigma orientado a objetos
 
 Nos permite analizar, diseñar y construir programas bajo el hecho de analizar objetos.
-Conceptos *Buscar funcionamiento y código de esto en Java.
-Abstracción: Es una representación no exacta de la realidad.
-Encapsulamiento
-Clases
-Atributos
-Métodos
-Instancia
-Herencia
-Polimorfismo
+
+#### Conceptos: *Buscar funcionamiento y código de esto en Java.
+
+* Abstracción: Es una representación no exacta de la realidad.
+* Encapsulamiento
+* Clases
+* Atributos
+* Métodos
+* Instancia
+* Herencia
+* Polimorfismo
 
 ### Consideraciones
 -El código debe estar identado

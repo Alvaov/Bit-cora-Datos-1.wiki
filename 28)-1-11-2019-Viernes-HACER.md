@@ -122,9 +122,9 @@ Algoritmo:
 1. Marca el primero como visitado (cola)
 1. Repita hasta que no pueda agregar más a la cola
 
-*Depth-First
+* Depth-First
 
-Utiliza un stack/pila
+Utiliza una pila/stack
 
 LIFO
 
